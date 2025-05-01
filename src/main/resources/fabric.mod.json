@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "bugelll",
+	"version": "${version}",
+	"name": "Bugelll",
+	"description": "ÓÃÓÚBugelll×¨Êômod",
+	"authors": [
+		"Emqo"
+	],
+	"contact": {
+		"homepage": "https://github.com/Emqo",
+		"sources": "https://github.com/Emqo"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/bugelll/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.bugelll.minecraft.Bugelll"
+		],
+		"client": [
+			"com.bugelll.minecraft.BugelllClient"
+		],
+		"fabric-datagen": [
+			"com.bugelll.minecraft.BugelllDataGenerator"
+		]
+	},
+	"mixins": [
+		"bugelll.mixins.json",
+		{
+			"config": "bugelll.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

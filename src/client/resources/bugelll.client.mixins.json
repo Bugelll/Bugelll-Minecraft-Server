@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.bugelll.minecraft.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+      "BugelllClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
